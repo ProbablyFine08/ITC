@@ -3,12 +3,6 @@ import heroImg from '../assets/hero1.png'
 function Explore() {
   return (
 <>
-<nav>
-  <button className="nav-button">Home</button>
-  <button className="nav-button">About</button>
-  <button className="nav-button">Explore</button>
-  <button className="nav-button">Essentials</button>
-</nav>
 <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />

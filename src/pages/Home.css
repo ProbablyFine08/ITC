@@ -2,10 +2,11 @@
   position: relative;
     .heroImg {
         width: 100%;
-        max-width: 400px;
+        max-width: 100dvw;
         height: auto;
         display: block;
         margin: 0 auto;
+        z-index: 1;
     }
 }
 

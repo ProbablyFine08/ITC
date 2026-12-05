@@ -28,8 +28,8 @@
   --glow-purple: rgba(123, 142, 255, 0.35);
   --glow-warm: rgba(241, 215, 195, 0.25);
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --sans: system-ui, 'Manrope', Roboto, sans-serif;
+  --heading: system-ui, 'Manrope', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
