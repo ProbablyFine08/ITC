@@ -1,0 +1,36 @@
+.History {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem, 2vw, 2rem);
+    padding-inline: clamp(1rem, 2vw, 1.6rem);
+    margin-top: 15dvw;
+}
+.History > img {
+  filter:
+    drop-shadow(0 0 10px #7B8EFF)
+    drop-shadow(0 0 25px rgba(123, 142, 255, 0.5))
+    drop-shadow(0 0 45px rgba(86, 96, 214, 0.4));
+}
+
+.history-header {
+    text-align: center;
+    /* margin-top: 50px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-inline: clamp(1rem, 2vw, 1.6rem);
+    &>span {
+        font-size: clamp(0.65rem, 1vw, 0.85rem);
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: clamp(0.15em, 0.4vw, 0.3em);
+
+    color: #aabaff;
+
+    }
+    &>p {
+        font-size: clamp(1rem, 1.5vw, 1.2rem);
+        line-height: 1.5;
+        color: var(--text-muted);
+    }
+}

@@ -36,7 +36,7 @@ function History() {
     <section className="history-section">
 
       <div className="history-timeline">
-        {historyItems.map((item, index) => (
+        {historyItems.map((item) => (
           <article className="history-item" key={item.year}>
             <div className="history-marker"></div>
 

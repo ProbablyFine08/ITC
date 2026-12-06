@@ -1,19 +1,20 @@
-import heroImg from '../assets/hero1.png'
+import eastwoodLogo from "../assets/Attractions/Eastwood_City_logo.webp";
 import './About.css'
+import History from "../components/History"
 
 function About() {
   return (
 <>
-<section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-        </div>
-        <div>
-          <h1>Get started</h1>
+ <section className="History">
+        <div className="history-header">
+          <span>The tale of Eastwood City</span>
           <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
+            Discover the story behind this vibrant city and the experiences that make it a unique destination.
           </p>
         </div>
+        <img src={eastwoodLogo} alt="Eastwood logo"/>
+
+        <History />
       </section>
       </>
     );

@@ -1,7 +1,7 @@
 import heroImg from "../assets/hero1.png";
-import EastwoodLogo from "../assets/Attractions/Eastwood_City_logo.webp";
+
 import "./Home.css";
-import History from "../components/History"
+
 
 function Home() {
   return (
@@ -44,15 +44,7 @@ function Home() {
         </div>
       </section>
 
-      <section className="History">
-        <div className="history-header">
-          <span>The tale of Eastwood City</span>
-          <p>
-            Discover the story behind this vibrant city and the experiences that make it a unique destination.
-          </p>
-        </div>
-        <History />
-      </section>
+     
     </main>
   );
 }
