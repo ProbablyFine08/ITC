@@ -15,6 +15,22 @@ function Essentials() {
           </p>
         </div>
         </section>
+  <section className="Travel">
+    <div className="Travel-header"> 
+      </div>
+      </section>
+  <section className="Dining">
+    <div className="Dining-header"> 
+      </div>
+      </section>
+  <section className="Shopping">
+    <div className="Shopping-header">
+      </div>
+      </section>
+      <section className="Accomodation">
+    <div className="Accomodation-header">
+      </div>
+      </section>
       </>
     );
     

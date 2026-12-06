@@ -1,0 +1,91 @@
+.highlights {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem, 2vw, 2rem);
+    padding-inline: clamp(1rem, 2vw, 1.6rem);
+    margin-bottom: clamp(2rem, 5vh, 4rem);
+}
+
+.highlight-header {
+    text-align: center;
+    margin-top: clamp(2rem, 5vh, 4rem);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-inline: clamp(1rem, 2vw, 1.6rem);
+    &>span {
+        font-size: clamp(0.65rem, 1vw, 0.85rem);
+    line-height: 0.5;
+    font-weight: 600;
+    letter-spacing: clamp(0.15em, 0.4vw, 0.3em);
+
+    color: #aabaff;
+
+    }
+    &>p {
+        font-size: clamp(1rem, 1.5vw, 1.2rem);
+        line-height: 1.5;
+        color: var(--text-muted);
+    }
+}
+
+.highlightImg {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    justify-content: space-between;
+    margin-bottom:5dvh;
+    gap: clamp(1rem, 2vw, 2rem);
+    
+    &>a,img {
+        width: 60dvw;
+        height: auto;
+        border-radius: clamp(0.6rem, 1vw, 0.85rem);
+        object-fit: cover;
+        object-position: center;
+        border: 1px solid var(--glass-border-bright);
+        box-shadow:
+    0 0 12px var(--glow-purple),
+    0 0 25px rgba(123, 142, 255, 0.2);
+
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+    }
+}
+
+.highlightImg img:hover {
+  transform: scale(1.03);
+
+  box-shadow:
+    0 0 15px var(--accent-primary),
+    0 0 35px var(--glow-purple),
+    0 0 55px rgba(123, 142, 255, 0.2);
+}
+
+.highlightImg:nth-child(even) img:hover {
+  box-shadow:
+    0 0 15px var(--highlight),
+    0 0 35px var(--glow-warm),
+    0 0 55px rgba(241, 215, 195, 0.2);
+}
+
+.highlightImg:nth-child(even) {
+  flex-direction: row-reverse;
+}
+.highlight-description {
+  flex: 1;display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.highlight-description h3 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  margin-bottom: 1rem;
+}
+
+.highlight-description p {
+  font-size: clamp(0.9rem, 1.2vw, 1.05rem);
+  line-height: 1.8;
+}
