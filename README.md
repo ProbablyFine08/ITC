@@ -2,6 +2,8 @@
 
 A modern, interactive website showcasing Eastwood City, located in Bagumbayan, Quezon City, Philippines. This project aims to introduce visitors to Eastwood City's attractions, history, dining destinations, shopping establishments, and accommodation options through an engaging and visually appealing experience.
 
+Website link: https://itc-group8.netlify.app/
+
 ## About the Project
 
 Eastwood City is a mixed-use urban development known for its residential communities, commercial establishments, shopping destinations, restaurants, and vibrant nightlife.
@@ -84,8 +86,6 @@ src/
 └── ...
 ```
 
-*Note: Adjust the folder structure above to match your actual project directories.*
-
 ## Installation and Setup
 
 ### Prerequisites
@@ -98,13 +98,13 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/ProbablyFine08/ITC>
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd <project-folder>
+cd <ITC>
 ```
 
 ### 3. Install Dependencies
