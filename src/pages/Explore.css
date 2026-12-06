@@ -1,62 +1,79 @@
 .highlights {
-    margin-top: 100px;
-    display: flex;
-    flex-direction: column;
-    gap: clamp(1rem, 2vw, 2rem);
-    padding-inline: clamp(1rem, 2vw, 1.6rem);
-    margin-bottom: clamp(2rem, 5vh, 4rem);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1rem, 2vw, 2rem);
+  margin: clamp(4rem, 8vw, 7rem) auto clamp(2rem, 5vh, 4rem);
+  padding-inline: clamp(1rem, 2vw, 1.6rem);
+  max-width: 1280px;
+  box-sizing: border-box;
 }
 
 .highlight-header {
-    text-align: center;
-    margin-top: clamp(2rem, 5vh, 4rem);
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding-inline: clamp(1rem, 2vw, 1.6rem);
-    &>span {
-        font-size: clamp(0.65rem, 1vw, 0.85rem);
-    line-height: 0.5;
-    font-weight: 600;
-    letter-spacing: clamp(0.15em, 0.4vw, 0.3em);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  margin-top: clamp(2rem, 5vh, 4rem);
+  padding-inline: clamp(1rem, 2vw, 1.6rem);
+  text-align: center;
+}
 
-    color: #aabaff;
+.highlight-header > span {
+  flex-shrink: 0;
+  color: #aabaff;
+  font-size: clamp(0.65rem, 1vw, 0.85rem);
+  font-weight: 600;
+  letter-spacing: clamp(0.15em, 0.4vw, 0.3em);
+  line-height: 1;
+}
 
-    }
-    &>p {
-        font-size: clamp(1rem, 1.5vw, 1.2rem);
-        line-height: 1.5;
-        color: var(--text-muted);
-    }
+.highlight-header > p {
+  color: var(--text-muted);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.5;
+}
+
+.highlights-container {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2rem, 5vw, 4rem);
+  width: 100%;
 }
 
 .highlightImg {
-    display: flex;
-    flex-direction: row;
-    text-align: center;
-    justify-content: space-between;
-    margin-bottom:5dvh;
-    gap: clamp(1rem, 2vw, 2rem);
-    
-    &>a,img {
-        width: 60dvw;
-        height: auto;
-        border-radius: clamp(0.6rem, 1vw, 0.85rem);
-        object-fit: cover;
-        object-position: center;
-        border: 1px solid var(--glass-border-bright);
-        box-shadow:
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1rem, 2vw, 2rem);
+  margin-bottom: 5dvh;
+  text-align: center;
+}
+
+.highlightImg > a {
+  display: block;
+  flex: 0 1 54%;
+  min-width: 0;
+}
+
+.highlightImg > a > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--glass-border-bright);
+  border-radius: clamp(0.6rem, 1vw, 0.85rem);
+  object-fit: cover;
+  object-position: center;
+  box-shadow:
     0 0 12px var(--glow-purple),
     0 0 25px rgba(123, 142, 255, 0.2);
-
   transition: transform 0.4s ease, box-shadow 0.4s ease;
-
-    }
 }
 
 .highlightImg img:hover {
   transform: scale(1.03);
-
   box-shadow:
     0 0 15px var(--accent-primary),
     0 0 35px var(--glow-purple),
@@ -73,19 +90,95 @@
 .highlightImg:nth-child(even) {
   flex-direction: row-reverse;
 }
+
 .highlight-description {
-  flex: 1;display: flex;
+  display: flex;
+  flex: 1 1 0;
   flex-direction: column;
   justify-content: center;
   min-width: 0;
 }
 
 .highlight-description h3 {
-  font-size: clamp(1.4rem, 2.5vw, 2rem);
   margin-bottom: 1rem;
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
 }
 
 .highlight-description p {
   font-size: clamp(0.9rem, 1.2vw, 1.05rem);
   line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .highlights {
+    gap: 1.5rem;
+    padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+  }
+
+  .highlight-header {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    padding-inline: 0;
+  }
+
+  .highlight-header > p {
+    max-width: 42rem;
+  }
+
+  .highlightImg,
+  .highlightImg:nth-child(even) {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .highlightImg > a {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .highlightImg > a > img {
+    aspect-ratio: 16 / 9;
+  }
+
+  .highlight-description {
+    text-align: left;
+  }
+}
+
+@media (max-width: 600px) {
+  .highlights {
+    gap: 1rem;
+    margin-top: 4rem;
+    padding-inline: 1rem;
+  }
+
+  .highlight-header > span {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+  }
+
+  .highlight-header > p {
+    font-size: 0.95rem;
+  }
+
+  .highlights-container {
+    gap: 1rem;
+  }
+
+  .highlightImg,
+  .highlightImg:nth-child(even) {
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .highlightImg > a > img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .highlight-description h3 {
+    margin-bottom: 0.5rem;
+  }
 }

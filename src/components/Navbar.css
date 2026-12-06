@@ -5,8 +5,10 @@
     transform: translateX(-50%);
 
     width: 90dvw;
+    max-width: 80rem;
     padding: 1rem 2rem;
     height: 10dvh;
+    box-sizing: border-box;
 
     display: flex;
     justify-content: space-evenly;
@@ -32,6 +34,9 @@
     z-index: 1000;
     h1{
         font-size: 1.75rem;
+        line-height: 1.1;
+        margin: 0;
+        white-space: nowrap;
     }
 }
 
@@ -69,4 +74,72 @@
 
 .nav-links a:hover {
     color: var(--highlight);
+}
+
+.nav-links a:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        width: calc(100% - 2rem);
+        height: auto;
+        min-height: 4.5rem;
+        padding: 0.85rem 1.25rem;
+        gap: 1rem;
+    }
+
+    .navbar h1 {
+        font-size: 1.5rem;
+    }
+
+    .navbar.scrolled {
+        height: auto;
+        min-height: 4rem;
+        padding: 0.7rem 1.1rem;
+    }
+
+    .navbar.scrolled h1 {
+        font-size: 1.35rem;
+    }
+
+    .nav-links {
+        gap: clamp(0.75rem, 2.5vw, 1.5rem);
+    }
+}
+
+@media (max-width: 700px) {
+    .navbar,
+    .navbar.scrolled {
+        top: 0.5rem;
+        width: calc(100% - 1rem);
+        min-height: 0;
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.4rem;
+        padding: 0.65rem 0.75rem;
+        border-radius: 16px;
+    }
+
+    .navbar h1,
+    .navbar.scrolled h1 {
+        font-size: 1.2rem;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.15rem 0.35rem;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 0.4rem 0.45rem;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
 }

@@ -678,6 +678,33 @@
 ========================================= */
 
 @media (max-width: 900px) {
+    .center {
+        width: calc(100% - 2rem);
+        margin: clamp(4.5rem, 10vw, 6rem) auto 3rem;
+        padding: clamp(1.5rem, 4vw, 3rem);
+    }
+
+    .start {
+        gap: 2rem;
+    }
+
+    .Main h2 {
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+    }
+
+    .Main img {
+        height: clamp(260px, 38vw, 400px);
+    }
+
+    .Sub {
+        gap: 0.75rem 1.25rem;
+        padding: clamp(1rem, 3vw, 1.5rem);
+    }
+
+    .Sub a {
+        height: clamp(160px, 24vw, 200px);
+    }
+
     .Accomodation-content {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -688,23 +715,113 @@
     .Accomodation {
         padding: 4rem 5%;
     }
+
+    .Travel-header,
+    .Dining-header,
+    .Shopping-header,
+    .Accomodation-header {
+        padding: clamp(1.5rem, 3vw, 2rem);
+        margin-bottom: 2.5rem;
+    }
+
+    .Travel-content,
+    .Dining-content,
+    .Shopping-content,
+    .Accomodation-content {
+        gap: 1.25rem;
+    }
+
+    .travel-card img,
+    .dining-card img,
+    .shopping-card img,
+    .accommodation-card img {
+        height: clamp(190px, 25vw, 230px);
+    }
+
+    .Plan-visit {
+        padding: 4.5rem 5%;
+    }
+
+    .Plan-visit-content {
+        padding: clamp(2rem, 4vw, 3rem);
+    }
 }
 
 @media (max-width: 600px) {
+    .center {
+        width: calc(100% - 1rem);
+        margin: 4.5rem auto 2rem;
+        padding: 1rem;
+        border-radius: 20px;
+    }
+
+    .start {
+        gap: 1.5rem;
+    }
+
+    .Main h2 {
+        font-size: clamp(1.6rem, 7vw, 2.2rem);
+        margin-bottom: 1rem;
+    }
+
+    .Main a,
+    .Main img {
+        border-radius: 16px;
+    }
+
+    .Main img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .Sub {
+        gap: 0.75rem;
+        padding: 1rem;
+        border-radius: 18px;
+    }
+
+    .Sub h3 {
+        margin-top: 0.75rem;
+        font-size: 1.2rem;
+    }
+
+    .Sub p {
+        font-size: 0.85rem;
+    }
+
+    .Sub a {
+        height: 170px;
+    }
+
     .Travel,
     .Dining,
     .Shopping,
     .Accomodation {
         min-height: auto;
-        padding: 3.5rem 5%;
+        padding: 3.5rem 1rem;
     }
 
     .Travel-header,
     .Dining-header,
     .Shopping-header,
     .Accomodation-header {
-        padding: 1.5rem;
+        padding: 1.25rem;
         margin-bottom: 2rem;
+    }
+
+    .Travel-header h2,
+    .Dining-header h2,
+    .Shopping-header h2,
+    .Accomodation-header h2 {
+        font-size: clamp(1.7rem, 7vw, 2.2rem);
+    }
+
+    .Travel-header p,
+    .Dining-header p,
+    .Shopping-header p,
+    .Accomodation-header p {
+        font-size: 0.92rem;
+        line-height: 1.7;
     }
 
     .Travel-content,
@@ -719,14 +836,62 @@
     .dining-card img,
     .shopping-card img,
     .accommodation-card img {
-        height: 210px;
+        height: 200px;
+    }
+
+    .travel-card h3,
+    .dining-card h3,
+    .shopping-card h3,
+    .accommodation-card h3 {
+        margin: 1rem 1rem 0.5rem;
+        font-size: 1.15rem;
+    }
+
+    .travel-card p,
+    .dining-card p,
+    .shopping-card p,
+    .accommodation-card p {
+        margin: 0 1rem 1.2rem;
+        font-size: 0.88rem;
     }
 
     .Plan-visit {
-        padding: 3rem 5%;
+        padding: 3rem 1rem;
     }
 
     .Plan-visit-content {
         padding: 2rem 1.2rem;
+    }
+
+    .Plan-visit-content span {
+        font-size: 0.7rem;
+        letter-spacing: 0.15em;
+    }
+
+    .maps-button {
+        margin-top: 2rem;
+        padding: 0.85rem 1.2rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 380px) {
+    .center {
+        padding: 0.75rem;
+    }
+
+    .Sub {
+        padding: 0.75rem;
+    }
+
+    .Sub a {
+        height: 150px;
+    }
+
+    .travel-card img,
+    .dining-card img,
+    .shopping-card img,
+    .accommodation-card img {
+        height: 180px;
     }
 }

@@ -109,7 +109,8 @@ body {
     position: relative;
     z-index: 1;
 
-    width: 100%;
+    flex: 1 1 0;
+    min-width: 0;
     max-width: clamp(20rem, 55vw, 45rem);
 
     display: flex;
@@ -151,7 +152,7 @@ body {
             #ffffff,
             #aabaff,
             #8b9cff);
-    font-size: clamp(2.8rem, 6vw, 6rem);
+    font-size: inherit;
 
     background-clip: text;
     -webkit-background-clip: text;
@@ -179,11 +180,7 @@ body {
   flex-direction: column;
   gap: clamp(2rem, 5vh, 4rem);
 }
-.hero-content{
-    display: flex;
-    flex-direction: column;
-    width: 100dvw;
-}
+
 .hero-primary {
   display: flex;
   flex-direction: row;
@@ -194,10 +191,21 @@ body {
   gap: clamp(2rem, 5vw, 5rem);
 }
 
+.hero-primary > p {
+    flex: 0 1 34rem;
+    min-width: 0;
+    max-width: 34rem;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: clamp(0.9rem, 1.1vw, 1rem);
+    line-height: 1.8;
+}
+
 .hero-secondary {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: center;
-  justify-content: space-between;
+  gap: clamp(0.5rem, 1.5vw, 1rem);
 
   background: var(--glass);
   backdrop-filter: blur(24px);
@@ -211,11 +219,14 @@ body {
     text-align: center;
     
     font-size: clamp(0.8rem, 1.1vw, 1rem);
-    width: 80dvw;
+    width: min(80vw, 70rem);
     text-decoration: none;
-    white-space: nowrap;
 
     transition: all 0.3s ease;
+}
+
+.hero-secondary > span {
+    min-width: 0;
 }
 
 .hero-secondary:hover {
@@ -242,8 +253,27 @@ body {
         padding-inline: clamp(1.5rem, 6vw, 4rem);
     }
 
+    .hero-primary {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: clamp(1.25rem, 4vw, 2rem);
+    }
+
     .hero-content {
-        max-width: clamp(20rem, 75vw, 40rem);
+        width: 100%;
+        max-width: 100%;
+        flex: none;
+    }
+
+    .hero-primary > p {
+        flex: none;
+        max-width: 42rem;
+    }
+
+    .hero-secondary {
+        width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 1rem;
     }
 
     .heroImg {
@@ -266,7 +296,11 @@ body {
     }
 
     .hero-content h1 {
-        font-size: clamp(2.5rem, 11vw, 3.8rem);
+        font-size: clamp(2.4rem, 10vw, 3.5rem);
+    }
+
+    .hero-content h1 span {
+        font-size: inherit;
     }
 
     .heroImg {
@@ -281,5 +315,15 @@ body {
 
     .hero-buttons {
         gap: 0.65rem;
+    }
+
+    .hero-secondary {
+        gap: 0.75rem;
+        padding: 0.9rem;
+        font-size: 0.85rem;
+    }
+
+    .hero-primary > p {
+        font-size: 0.9rem;
     }
 }
