@@ -31,7 +31,7 @@ function Navbar() {
       <div className="nav-links">
         <Link to="/" onClick={scrollToTop}>Home</Link>
         <Link to="/explore" onClick={scrollToTop}>Explore</Link>
-        <Link to="/essentialFs" onClick={scrollToTop}>Essentials</Link>
+        <Link to="/essentials" onClick={scrollToTop}>Essentials</Link>
         <Link to="/about" onClick={scrollToTop}>About</Link>
       </div>
     </nav>

@@ -4,6 +4,11 @@ import resto from "../assets/Attractions/resto2.jpg";
 import shop from "../assets/Attractions/shopping centers1.jpg";
 import accommodation from "../assets/Attractions/accommodation.jpg";
 
+import travel from "../assets/Attractions/travel.webp"
+import travel1 from "../assets/Attractions/travel1.jpg"
+import travel2 from "../assets/Attractions/travel2.jpg"
+import travel3 from "../assets/Attractions/streetview.jpg"
+
 import resto1 from "../assets/Attractions/resto.jpg";
 import resto2 from "../assets/Attractions/Dining2.jpg";
 import resto3 from "../assets/Attractions/Dining.jpg";
@@ -65,7 +70,7 @@ function Essentials() {
 
         <div className="Travel-content">
           <div className="travel-card">
-            <img src={daytime} alt="Eastwood City streets" />
+            <img src={travel2} alt="Eastwood City streets" />
             <h3>Public Transportation</h3>
             <p>
               Explore public transportation options that can take you to
@@ -74,7 +79,7 @@ function Essentials() {
           </div>
 
           <div className="travel-card">
-            <img src={nightlife} alt="Eastwood City at night" />
+            <img src={travel1} alt="Eastwood City at night" />
             <h3>Private Vehicles</h3>
             <p>
               Planning to drive? Find your way to Eastwood City and check
@@ -83,7 +88,7 @@ function Essentials() {
           </div>
 
           <div className="travel-card">
-            <img src={daytime} alt="Eastwood City pedestrian area" />
+            <img src={travel3} alt="Eastwood City pedestrian area" />
             <h3>Ride-Hailing Services</h3>
             <p>
               Conveniently reach your destination using ride-hailing services
@@ -92,7 +97,7 @@ function Essentials() {
           </div>
 
           <div className="travel-card">
-            <img src={nightlife} alt="Eastwood City walkways" />
+            <img src={travel} alt="Eastwood City walkways" />
             <h3>Getting Around on Foot</h3>
             <p>
               Explore Eastwood City's walkways, establishments, and
