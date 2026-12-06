@@ -3,6 +3,12 @@ import { Link } from "react-router-dom";
 import "./Navbar.css";
 
 function Navbar() {
+  const scrollToTop = () => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth",
+  });
+};
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
@@ -25,10 +31,10 @@ function Navbar() {
       <h1 className="logo">Eastwood Ortigas</h1>
 
       <div className="nav-links">
-        <Link to="/">Home</Link>
-        <Link to="/explore">Explore</Link>
-        <Link to="/essentials">Essentials</Link>
-        <Link to="/about">About</Link>
+        <Link to="/" onClick={scrollToTop}>Home</Link>
+        <Link to="/explore" onClick={scrollToTop}>Explore</Link>
+        <Link to="/essentials" onClick={scrollToTop}>Essentials</Link>
+        <Link to="/about" onClick={scrollToTop}>About</Link>
       </div>
     </nav>
   );

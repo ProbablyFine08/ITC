@@ -31,6 +31,7 @@ function Home() {
               Eastwood City is a 35-hectare mixed-use development located in
               Bagumbayan, Quezon City, Philippines. Discover a vibrant
               destination for living, working, shopping, and entertainment.
+              Home to 85 BPO companies, welcome to the city that never sleeps.
             </p>
           </div>
 
