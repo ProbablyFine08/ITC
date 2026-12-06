@@ -10,6 +10,10 @@
     drop-shadow(0 0 10px #7B8EFF)
     drop-shadow(0 0 25px rgba(123, 142, 255, 0.5))
     drop-shadow(0 0 45px rgba(86, 96, 214, 0.4));
+
+    opacity: 0;
+  transform: translateY(25px);
+  animation: historyReveal 0.7s ease forwards;
 }
 
 .history-header {

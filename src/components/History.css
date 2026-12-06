@@ -5,9 +5,10 @@
   position: relative;
   width: 100%;
   /* padding: 6rem 8%; */
-  background: var(--bg-primary);
+  background: white;
   color: var(--text-primary);
   overflow: hidden;
+  border: var(--glass-border);
 }
 
 /* SECTION HEADING */
