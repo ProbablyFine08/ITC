@@ -1,5 +1,5 @@
 
-/* FAQ SECTION */
+
 
 .footer-faq {
   width: 100%;
@@ -10,7 +10,7 @@
   color: var(--text-primary);
 }
 
-/* HEADING */
+
 
 .faq-heading {
   text-align: center;
@@ -39,7 +39,7 @@
   margin: 0 auto;
 }
 
-/* FAQ CONTAINER */
+
 
 .faq-container {
   display: flex;
@@ -47,7 +47,7 @@
   gap: 1rem;
 }
 
-/* FAQ ITEM - GLASSMORPHISM */
+
 
 .faq-item {
   background: var(--glass);
@@ -69,7 +69,7 @@
     background 0.3s ease;
 }
 
-/* HOVER AND ACTIVE */
+
 
 .faq-item:hover,
 .faq-item.active {
@@ -81,7 +81,7 @@
     0 5px 25px rgba(0, 0, 0, 0.2);
 }
 
-/* QUESTION BUTTON */
+
 
 .faq-question {
   width: 100%;
@@ -110,7 +110,7 @@
   overflow-wrap: anywhere;
 }
 
-/* PLUS ICON */
+
 
 .faq-icon {
   display: flex;
@@ -135,7 +135,7 @@
   color: var(--highlight);
 }
 
-/* ANSWER ANIMATION */
+
 
 .faq-answer {
   display: grid;
@@ -161,7 +161,7 @@
   overflow-wrap: anywhere;
 }
 
-/* KEYBOARD ACCESSIBILITY */
+
 
 .faq-question:focus-visible {
   outline: 2px solid var(--accent-primary);
@@ -169,7 +169,7 @@
   border-radius: 12px;
 }
 
-/* TABLET */
+
 
 @media (max-width: 1024px) {
   .footer-faq {
@@ -189,7 +189,7 @@
   }
 }
 
-/* MOBILE */
+
 
 @media (max-width: 768px) {
   .footer-faq {

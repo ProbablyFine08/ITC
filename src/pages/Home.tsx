@@ -13,9 +13,7 @@ function Home() {
 
         <div className="hero-overlay"></div>
 
-        {/* Main hero wrapper */}
         <div className="hero-wrapper">
-          {/* Heading and description */}
           <div className="hero-primary">
             <div className="hero-content">
               <span className="hero-eyebrow">WELCOME TO EASTWOOD CITY</span>
@@ -35,7 +33,6 @@ function Home() {
             </p>
           </div>
 
-          {/* Statistics underneath */}
           <div className="hero-secondary">
             <span>18.7 hectares</span>
             <span>23 residential towers</span>

@@ -17,8 +17,6 @@ function Navbar() {
     };
 
     window.addEventListener("scroll", handleScroll);
-
-    // Check initial scroll position
     handleScroll();
 
     return () => {
