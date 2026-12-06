@@ -21,18 +21,19 @@
 
     border-radius: 20px;
     transition:
-    height 0.4s ease-in-out,
-    padding 0.4s ease-in-out,
-    background 0.4s ease-in-out,
-    box-shadow 0.4s ease-in-out,
-    backdrop-filter 0.4s ease-in-out;
+        height 0.4s ease-in-out,
+        padding 0.4s ease-in-out,
+        background 0.4s ease-in-out,
+        box-shadow 0.4s ease-in-out,
+        backdrop-filter 0.4s ease-in-out;
 
     box-shadow:
         0 0 30px var(--glow-purple),
         inset 0 1px 0 rgba(255, 255, 255, 0.1);
 
     z-index: 1000;
-    h1{
+
+    h1 {
         font-size: 1.75rem;
         line-height: 1.1;
         margin: 0;
@@ -40,7 +41,7 @@
     }
 }
 
-.navbar.glass{
+.navbar.glass {
     justify-content: space-between;
 }
 
@@ -111,6 +112,7 @@
 }
 
 @media (max-width: 700px) {
+
     .navbar,
     .navbar.scrolled {
         top: 0.5rem;

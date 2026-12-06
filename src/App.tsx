@@ -10,7 +10,6 @@ import Navbar from "./components/Navbar";
 import FAQ from "./components/FAQ.tsx";
 import Footer from "./components/Footer";
 
-
 function App() {
   return (
     <>

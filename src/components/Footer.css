@@ -1,17 +1,17 @@
 .footer {
-     display: flex;
-     flex-direction: column;
-     align-items: center;
-     justify-content: center;
-     gap: clamp(0.5rem, 1vw, 1rem);
-     background: var(--bg-tertiary);
-     backdrop-filter: blur(20px);
-     height: 5dvh;
-     padding: 1rem 2rem;
-        border-top: 1px solid var(--glass-border);
-        box-shadow:
-            0 0 30px var(--glow-purple),
-            inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(0.5rem, 1vw, 1rem);
+    background: var(--bg-tertiary);
+    backdrop-filter: blur(20px);
+    height: 5dvh;
+    padding: 1rem 2rem;
+    border-top: 1px solid var(--glass-border);
+    box-shadow:
+        0 0 30px var(--glow-purple),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
     margin-bottom: 10px;
-    position:sticky;
+    position: sticky;
 }

@@ -19,7 +19,7 @@
   text-align: center;
 }
 
-.highlight-header > span {
+.highlight-header>span {
   flex-shrink: 0;
   color: #aabaff;
   font-size: clamp(0.65rem, 1vw, 0.85rem);
@@ -28,7 +28,7 @@
   line-height: 1;
 }
 
-.highlight-header > p {
+.highlight-header>p {
   color: var(--text-muted);
   font-size: clamp(1rem, 1.5vw, 1.2rem);
   line-height: 1.5;
@@ -51,13 +51,13 @@
   text-align: center;
 }
 
-.highlightImg > a {
+.highlightImg>a {
   display: block;
   flex: 0 1 54%;
   min-width: 0;
 }
 
-.highlightImg > a > img {
+.highlightImg>a>img {
   display: block;
   width: 100%;
   height: auto;
@@ -122,7 +122,7 @@
     padding-inline: 0;
   }
 
-  .highlight-header > p {
+  .highlight-header>p {
     max-width: 42rem;
   }
 
@@ -134,12 +134,12 @@
     margin-bottom: 2rem;
   }
 
-  .highlightImg > a {
+  .highlightImg>a {
     flex-basis: auto;
     width: 100%;
   }
 
-  .highlightImg > a > img {
+  .highlightImg>a>img {
     aspect-ratio: 16 / 9;
   }
 
@@ -155,12 +155,12 @@
     padding-inline: 1rem;
   }
 
-  .highlight-header > span {
+  .highlight-header>span {
     font-size: 0.7rem;
     letter-spacing: 0.15em;
   }
 
-  .highlight-header > p {
+  .highlight-header>p {
     font-size: 0.95rem;
   }
 
@@ -174,7 +174,7 @@
     margin-bottom: 1.5rem;
   }
 
-  .highlightImg > a > img {
+  .highlightImg>a>img {
     aspect-ratio: 4 / 3;
   }
 

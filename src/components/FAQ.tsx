@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import "./FAQ.css";
 
@@ -42,17 +41,13 @@ function FAQ() {
       <div className="faq-heading">
         <span className="faq-eyebrow">NEED HELP?</span>
         <h2>Frequently Asked Questions</h2>
-        <p>
-          Find answers to common questions about exploring Eastwood City.
-        </p>
+        <p>Find answers to common questions about exploring Eastwood City.</p>
       </div>
 
       <div className="faq-container">
         {faqItems.map((item, index) => (
           <div
-            className={`faq-item ${
-              activeIndex === index ? "active" : ""
-            }`}
+            className={`faq-item ${activeIndex === index ? "active" : ""}`}
             key={index}
           >
             <button

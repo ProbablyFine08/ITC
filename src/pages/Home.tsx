@@ -2,7 +2,6 @@ import heroImg from "../assets/hero1.png";
 
 import "./Home.css";
 
-
 function Home() {
   return (
     <main>
@@ -28,8 +27,8 @@ function Home() {
             <p>
               Eastwood City is a 35-hectare mixed-use development located in
               Bagumbayan, Quezon City, Philippines. Discover a vibrant
-              destination for living, working, shopping, and entertainment.
-              Home to 85 BPO companies, welcome to the city that never sleeps.
+              destination for living, working, shopping, and entertainment. Home
+              to 85 BPO companies, welcome to the city that never sleeps.
             </p>
           </div>
 
@@ -41,8 +40,6 @@ function Home() {
           </div>
         </div>
       </section>
-
-     
     </main>
   );
 }

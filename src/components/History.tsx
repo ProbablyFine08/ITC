@@ -34,7 +34,6 @@ const historyItems = [
 function History() {
   return (
     <section className="history-section">
-
       <div className="history-timeline">
         {historyItems.map((item) => (
           <article className="history-item" key={item.year}>
